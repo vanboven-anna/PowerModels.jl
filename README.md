@@ -1,6 +1,10 @@
 # PowerModels with bus-type switching 
 This repository is forked from LANL's PowerModels.jl repo. It maintains the same functionality but adds in the framework to use bus-type switching to improve the solution to AC power flow.
 
+## Reactive power sharing results
+
+The joint controller with Q-limit fallback cleared all voltage and reactive-power limits on 629 of 787 operating scenarios across 12 grids. The one-target sharing rule cleared 434. The [complete results table](research/reactive_sharing/all_results.csv) includes the other policies, case-by-case scores, engineering audits, and matched baselines. The [Excel version](research/reactive_sharing/all_results.xlsx) has the same rows and filters. See the [experiment report](research/reactive_sharing/README.md) for the control equations and replay instructions.
+
 ## Setup 
 This project uses Julia's built-in package manager with Project.toml and Manifest.toml. Scripts can be run from a julia REPL with the line `include("path_to_script.jl")`. 
 

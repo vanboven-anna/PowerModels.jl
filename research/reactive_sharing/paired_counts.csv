@@ -1,0 +1,481 @@
+experiment,case,scenario,comparison,better,tied,worse,unpaired
+grainger_archive,case118,native,grainger_alt1,0,2,0,0
+grainger_archive,case118,native,grainger_collateral_warm,0,2,0,0
+grainger_archive,case118,native,grainger_local,0,2,0,0
+grainger_archive,case118,stress,grainger_alt1,0,0,2,0
+grainger_archive,case118,stress,grainger_collateral_warm,1,0,1,0
+grainger_archive,case118,stress,grainger_local,1,0,1,0
+grainger_archive,case1354_pegase,native,grainger_alt1,0,1,0,0
+grainger_archive,case1354_pegase,native,grainger_collateral_warm,1,0,0,0
+grainger_archive,case1354_pegase,native,grainger_local,1,0,0,0
+grainger_archive,case1354_pegase,stress,grainger_alt1,1,0,0,0
+grainger_archive,case1354_pegase,stress,grainger_collateral_warm,1,0,0,0
+grainger_archive,case1354_pegase,stress,grainger_local,1,0,0,0
+grainger_archive,case14,native,grainger_alt1,2,0,0,0
+grainger_archive,case14,native,grainger_collateral_warm,2,0,0,0
+grainger_archive,case14,native,grainger_local,2,0,0,0
+grainger_archive,case14,stress,grainger_alt1,2,0,0,0
+grainger_archive,case14,stress,grainger_collateral_warm,2,0,0,0
+grainger_archive,case14,stress,grainger_local,2,0,0,0
+grainger_archive,case30,native,grainger_alt1,0,2,0,0
+grainger_archive,case30,native,grainger_collateral_warm,0,2,0,0
+grainger_archive,case30,native,grainger_local,0,2,0,0
+grainger_archive,case30,stress,grainger_alt1,1,0,0,0
+grainger_archive,case30,stress,grainger_collateral_warm,1,0,0,0
+grainger_archive,case30,stress,grainger_local,1,0,0,0
+grainger_archive,case300,native,grainger_alt1,0,0,2,0
+grainger_archive,case300,native,grainger_collateral_warm,1,0,1,0
+grainger_archive,case300,native,grainger_local,1,0,1,0
+grainger_archive,case300,stress,grainger_alt1,2,0,0,0
+grainger_archive,case300,stress,grainger_collateral_warm,2,0,0,0
+grainger_archive,case300,stress,grainger_local,2,0,0,0
+grainger_archive,case39,native,grainger_alt1,1,1,0,0
+grainger_archive,case39,native,grainger_collateral_warm,1,1,0,0
+grainger_archive,case39,native,grainger_local,2,0,0,0
+grainger_archive,case39,stress,grainger_alt1,2,0,0,0
+grainger_archive,case39,stress,grainger_collateral_warm,2,0,0,0
+grainger_archive,case39,stress,grainger_local,2,0,0,0
+grainger_archive,case57,native,grainger_alt1,0,2,0,0
+grainger_archive,case57,native,grainger_collateral_warm,0,2,0,0
+grainger_archive,case57,native,grainger_local,0,2,0,0
+grainger_archive,case57,stress,grainger_alt1,1,0,1,0
+grainger_archive,case57,stress,grainger_collateral_warm,2,0,0,0
+grainger_archive,case57,stress,grainger_local,2,0,0,0
+grid,case118,native,adaptive_q vs equal_q,0,3,0,0
+grid,case118,native,adaptive_q vs greedy_sm2,0,3,0,0
+grid,case118,native,adaptive_q vs single_q,0,3,0,0
+grid,case118,stress,adaptive_q vs equal_q,2,0,1,0
+grid,case118,stress,adaptive_q vs greedy_sm2,3,0,0,0
+grid,case118,stress,adaptive_q vs single_q,3,0,0,0
+grid,case1354_pegase,native,adaptive_q vs equal_q,0,3,0,0
+grid,case1354_pegase,native,adaptive_q vs greedy_sm2,0,2,1,0
+grid,case1354_pegase,native,adaptive_q vs single_q,0,3,0,0
+grid,case1354_pegase,stress,adaptive_q vs equal_q,3,0,0,0
+grid,case1354_pegase,stress,adaptive_q vs greedy_sm2,3,0,0,0
+grid,case1354_pegase,stress,adaptive_q vs single_q,3,0,0,0
+grid,case14,native,adaptive_q vs equal_q,0,3,0,0
+grid,case14,native,adaptive_q vs greedy_sm2,3,0,0,0
+grid,case14,native,adaptive_q vs single_q,0,3,0,0
+grid,case14,stress,adaptive_q vs equal_q,0,3,0,0
+grid,case14,stress,adaptive_q vs greedy_sm2,3,0,0,0
+grid,case14,stress,adaptive_q vs single_q,0,3,0,0
+grid,case240,dc,adaptive_q vs equal_q,0,3,0,0
+grid,case240,dc,adaptive_q vs greedy_sm2,1,2,0,0
+grid,case240,dc,adaptive_q vs single_q,0,3,0,0
+grid,case240,native,adaptive_q vs equal_q,0,0,0,1
+grid,case240,native,adaptive_q vs greedy_sm2,0,0,0,1
+grid,case240,native,adaptive_q vs single_q,0,0,0,1
+grid,case2869_pegase,dc,adaptive_q vs equal_q,0,3,0,0
+grid,case2869_pegase,dc,adaptive_q vs greedy_sm2,0,3,0,0
+grid,case2869_pegase,dc,adaptive_q vs single_q,0,3,0,0
+grid,case2869_pegase,native,adaptive_q vs equal_q,1,0,0,0
+grid,case2869_pegase,native,adaptive_q vs greedy_sm2,0,0,1,0
+grid,case2869_pegase,native,adaptive_q vs single_q,1,0,0,0
+grid,case30,native,adaptive_q vs equal_q,0,3,0,0
+grid,case30,native,adaptive_q vs greedy_sm2,0,3,0,0
+grid,case30,native,adaptive_q vs single_q,0,3,0,0
+grid,case30,stress,adaptive_q vs equal_q,0,2,0,0
+grid,case30,stress,adaptive_q vs greedy_sm2,2,0,0,0
+grid,case30,stress,adaptive_q vs single_q,0,2,0,0
+grid,case300,native,adaptive_q vs equal_q,2,1,0,0
+grid,case300,native,adaptive_q vs greedy_sm2,1,0,2,0
+grid,case300,native,adaptive_q vs single_q,2,1,0,0
+grid,case300,stress,adaptive_q vs equal_q,2,1,0,0
+grid,case300,stress,adaptive_q vs greedy_sm2,2,0,1,0
+grid,case300,stress,adaptive_q vs single_q,2,1,0,0
+grid,case39,native,adaptive_q vs equal_q,0,3,0,0
+grid,case39,native,adaptive_q vs greedy_sm2,3,0,0,0
+grid,case39,native,adaptive_q vs single_q,0,3,0,0
+grid,case39,stress,adaptive_q vs equal_q,0,3,0,0
+grid,case39,stress,adaptive_q vs greedy_sm2,3,0,0,0
+grid,case39,stress,adaptive_q vs single_q,0,3,0,0
+grid,case57,native,adaptive_q vs equal_q,0,3,0,0
+grid,case57,native,adaptive_q vs greedy_sm2,0,3,0,0
+grid,case57,native,adaptive_q vs single_q,2,1,0,0
+grid,case57,stress,adaptive_q vs equal_q,0,0,3,0
+grid,case57,stress,adaptive_q vs greedy_sm2,3,0,0,0
+grid,case57,stress,adaptive_q vs single_q,0,0,3,0
+grid,case7336,dc,adaptive_q vs equal_q,2,1,0,0
+grid,case7336,dc,adaptive_q vs greedy_sm2,1,2,0,0
+grid,case7336,dc,adaptive_q vs single_q,1,2,0,0
+grid,case7336,native,adaptive_q vs equal_q,0,0,1,0
+grid,case7336,native,adaptive_q vs greedy_sm2,1,0,0,0
+grid,case7336,native,adaptive_q vs single_q,1,0,0,0
+grid,case9241_pegase,dc,adaptive_q vs equal_q,0,1,0,2
+grid,case9241_pegase,dc,adaptive_q vs greedy_sm2,0,1,0,2
+grid,case9241_pegase,dc,adaptive_q vs single_q,0,1,0,2
+grid,case9241_pegase,native,adaptive_q vs equal_q,0,1,0,0
+grid,case9241_pegase,native,adaptive_q vs greedy_sm2,0,1,0,0
+grid,case9241_pegase,native,adaptive_q vs single_q,0,1,0,0
+grid,case_ACTIVSg2000,dc,adaptive_q vs equal_q,0,0,0,3
+grid,case_ACTIVSg2000,dc,adaptive_q vs greedy_sm2,0,0,0,3
+grid,case_ACTIVSg2000,dc,adaptive_q vs single_q,0,0,0,3
+grid,case_ACTIVSg2000,native,adaptive_q vs equal_q,0,1,0,0
+grid,case_ACTIVSg2000,native,adaptive_q vs greedy_sm2,0,1,0,0
+grid,case_ACTIVSg2000,native,adaptive_q vs single_q,0,1,0,0
+grid_branch,case240,dc,adaptive_q vs collateral_smw,0,0,0,3
+grid_branch,case240,dc,adaptive_q vs local,0,0,0,3
+grid_branch,case240,native,adaptive_q vs collateral_smw,0,0,0,1
+grid_branch,case240,native,adaptive_q vs local,0,0,0,1
+grid_branch,case2869_pegase,dc,adaptive_q vs alternating_k1,3,0,0,0
+grid_branch,case2869_pegase,dc,adaptive_q vs collateral_smw,3,0,0,0
+grid_branch,case2869_pegase,dc,adaptive_q vs local,3,0,0,0
+grid_branch,case2869_pegase,native,adaptive_q vs alternating_k1,0,0,1,0
+grid_branch,case2869_pegase,native,adaptive_q vs collateral_smw,1,0,0,0
+grid_branch,case2869_pegase,native,adaptive_q vs local,1,0,0,0
+grid_branch,case7336,dc,adaptive_q vs alternating_k1,2,1,0,0
+grid_branch,case7336,dc,adaptive_q vs collateral_smw,0,0,0,3
+grid_branch,case7336,dc,adaptive_q vs local,0,0,0,3
+grid_branch,case7336,native,adaptive_q vs alternating_k1,1,0,0,0
+grid_branch,case7336,native,adaptive_q vs collateral_smw,0,0,0,1
+grid_branch,case7336,native,adaptive_q vs local,0,0,0,1
+grid_branch,case9241_pegase,dc,adaptive_q vs alternating_k1,1,0,0,2
+grid_branch,case9241_pegase,dc,adaptive_q vs collateral_smw,1,0,0,2
+grid_branch,case9241_pegase,dc,adaptive_q vs local,1,0,0,2
+grid_branch,case9241_pegase,native,adaptive_q vs alternating_k1,0,1,0,0
+grid_branch,case9241_pegase,native,adaptive_q vs collateral_smw,0,0,1,0
+grid_branch,case9241_pegase,native,adaptive_q vs local,0,0,1,0
+grid_branch,case_ACTIVSg2000,dc,adaptive_q vs collateral_smw,0,0,0,3
+grid_branch,case_ACTIVSg2000,dc,adaptive_q vs local,0,0,0,3
+grid_branch,case_ACTIVSg2000,native,adaptive_q vs collateral_smw,1,0,0,0
+grid_branch,case_ACTIVSg2000,native,adaptive_q vs local,1,0,0,0
+holdout,case2869_pegase,dc,adaptive_q vs equal_q,0,5,2,0
+holdout,case2869_pegase,dc,adaptive_q vs greedy_sm2,0,7,0,0
+holdout,case2869_pegase,dc,adaptive_q vs single_q,0,5,2,0
+holdout,case2869_pegase,dc,adaptive_q_interleaved vs adaptive_q,7,0,0,0
+holdout,case2869_pegase,dc,adaptive_q_interleaved vs equal_q_interleaved,2,0,5,0
+holdout,case2869_pegase,dc,adaptive_q_interleaved vs single_q_interleaved,2,0,5,0
+holdout,case7336,dc,adaptive_q vs equal_q,5,2,0,0
+holdout,case7336,dc,adaptive_q vs greedy_sm2,2,3,2,0
+holdout,case7336,dc,adaptive_q vs single_q,4,3,0,0
+holdout,case7336,dc,adaptive_q_interleaved vs adaptive_q,0,4,3,0
+holdout,case7336,dc,adaptive_q_interleaved vs equal_q_interleaved,5,2,0,0
+holdout,case7336,dc,adaptive_q_interleaved vs single_q_interleaved,3,3,1,0
+holdout,case9241_pegase,dc,adaptive_q vs equal_q,0,2,0,5
+holdout,case9241_pegase,dc,adaptive_q vs greedy_sm2,0,2,0,5
+holdout,case9241_pegase,dc,adaptive_q vs single_q,0,2,0,5
+holdout,case9241_pegase,dc,adaptive_q_interleaved vs adaptive_q,2,0,0,5
+holdout,case9241_pegase,dc,adaptive_q_interleaved vs equal_q_interleaved,1,1,0,5
+holdout,case9241_pegase,dc,adaptive_q_interleaved vs single_q_interleaved,1,1,0,5
+holdout_branch,case2869_pegase,dc,adaptive_q vs collateral_smw,7,0,0,0
+holdout_branch,case2869_pegase,dc,adaptive_q_interleaved vs collateral_smw,7,0,0,0
+holdout_branch,case7336,dc,adaptive_q vs collateral_smw,0,0,0,7
+holdout_branch,case7336,dc,adaptive_q_interleaved vs collateral_smw,0,0,0,7
+holdout_branch,case9241_pegase,dc,adaptive_q vs collateral_smw,2,0,0,5
+holdout_branch,case9241_pegase,dc,adaptive_q_interleaved vs collateral_smw,2,0,0,5
+interleaved,case118,native,adaptive_q_interleaved vs adaptive_q,0,3,0,0
+interleaved,case118,native,adaptive_q_interleaved vs equal_q_interleaved,0,3,0,0
+interleaved,case118,native,adaptive_q_interleaved vs single_q_interleaved,0,3,0,0
+interleaved,case118,stress,adaptive_q_interleaved vs adaptive_q,0,3,0,0
+interleaved,case118,stress,adaptive_q_interleaved vs equal_q_interleaved,2,0,1,0
+interleaved,case118,stress,adaptive_q_interleaved vs single_q_interleaved,3,0,0,0
+interleaved,case1354_pegase,native,adaptive_q_interleaved vs adaptive_q,1,2,0,0
+interleaved,case1354_pegase,native,adaptive_q_interleaved vs equal_q_interleaved,0,3,0,0
+interleaved,case1354_pegase,native,adaptive_q_interleaved vs single_q_interleaved,0,3,0,0
+interleaved,case1354_pegase,stress,adaptive_q_interleaved vs adaptive_q,3,0,0,0
+interleaved,case1354_pegase,stress,adaptive_q_interleaved vs equal_q_interleaved,3,0,0,0
+interleaved,case1354_pegase,stress,adaptive_q_interleaved vs single_q_interleaved,3,0,0,0
+interleaved,case240,dc,adaptive_q_interleaved vs adaptive_q,0,2,1,0
+interleaved,case240,dc,adaptive_q_interleaved vs equal_q_interleaved,0,2,1,0
+interleaved,case240,dc,adaptive_q_interleaved vs single_q_interleaved,1,2,0,0
+interleaved,case240,native,adaptive_q_interleaved vs adaptive_q,0,0,0,1
+interleaved,case240,native,adaptive_q_interleaved vs equal_q_interleaved,0,0,0,1
+interleaved,case240,native,adaptive_q_interleaved vs single_q_interleaved,0,0,0,1
+interleaved,case2869_pegase,dc,adaptive_q_interleaved vs adaptive_q,3,0,0,0
+interleaved,case2869_pegase,dc,adaptive_q_interleaved vs equal_q_interleaved,0,0,3,0
+interleaved,case2869_pegase,dc,adaptive_q_interleaved vs single_q_interleaved,0,0,3,0
+interleaved,case2869_pegase,native,adaptive_q_interleaved vs adaptive_q,0,0,1,0
+interleaved,case2869_pegase,native,adaptive_q_interleaved vs equal_q_interleaved,1,0,0,0
+interleaved,case2869_pegase,native,adaptive_q_interleaved vs single_q_interleaved,1,0,0,0
+interleaved,case300,native,adaptive_q_interleaved vs adaptive_q,0,2,1,0
+interleaved,case300,native,adaptive_q_interleaved vs equal_q_interleaved,2,1,0,0
+interleaved,case300,native,adaptive_q_interleaved vs single_q_interleaved,2,1,0,0
+interleaved,case300,stress,adaptive_q_interleaved vs adaptive_q,0,3,0,0
+interleaved,case300,stress,adaptive_q_interleaved vs equal_q_interleaved,2,1,0,0
+interleaved,case300,stress,adaptive_q_interleaved vs single_q_interleaved,2,1,0,0
+interleaved,case7336,dc,adaptive_q_interleaved vs adaptive_q,0,2,1,0
+interleaved,case7336,dc,adaptive_q_interleaved vs equal_q_interleaved,2,1,0,0
+interleaved,case7336,dc,adaptive_q_interleaved vs single_q_interleaved,1,2,0,0
+interleaved,case7336,native,adaptive_q_interleaved vs adaptive_q,1,0,0,0
+interleaved,case7336,native,adaptive_q_interleaved vs equal_q_interleaved,0,0,1,0
+interleaved,case7336,native,adaptive_q_interleaved vs single_q_interleaved,1,0,0,0
+interleaved,case9241_pegase,dc,adaptive_q_interleaved vs adaptive_q,1,0,0,2
+interleaved,case9241_pegase,dc,adaptive_q_interleaved vs equal_q_interleaved,0,1,0,2
+interleaved,case9241_pegase,dc,adaptive_q_interleaved vs single_q_interleaved,0,1,0,2
+interleaved,case9241_pegase,native,adaptive_q_interleaved vs adaptive_q,0,1,0,0
+interleaved,case9241_pegase,native,adaptive_q_interleaved vs equal_q_interleaved,0,1,0,0
+interleaved,case9241_pegase,native,adaptive_q_interleaved vs single_q_interleaved,0,1,0,0
+interleaved,case_ACTIVSg2000,dc,adaptive_q_interleaved vs adaptive_q,0,0,0,3
+interleaved,case_ACTIVSg2000,dc,adaptive_q_interleaved vs equal_q_interleaved,0,0,0,3
+interleaved,case_ACTIVSg2000,dc,adaptive_q_interleaved vs single_q_interleaved,0,0,0,3
+interleaved,case_ACTIVSg2000,native,adaptive_q_interleaved vs adaptive_q,0,1,0,0
+interleaved,case_ACTIVSg2000,native,adaptive_q_interleaved vs equal_q_interleaved,0,1,0,0
+interleaved,case_ACTIVSg2000,native,adaptive_q_interleaved vs single_q_interleaved,0,1,0,0
+optional,case118,native,select_q vs adaptive_q,0,3,0,0
+optional,case118,native,select_q vs greedy_sm2,0,3,0,0
+optional,case118,native,select_q vs single_q,0,3,0,0
+optional,case118,stress,select_q vs adaptive_q,2,0,1,0
+optional,case118,stress,select_q vs greedy_sm2,3,0,0,0
+optional,case118,stress,select_q vs single_q,3,0,0,0
+optional,case1354_pegase,native,select_q vs adaptive_q,0,3,0,0
+optional,case1354_pegase,native,select_q vs greedy_sm2,0,2,1,0
+optional,case1354_pegase,native,select_q vs single_q,0,3,0,0
+optional,case1354_pegase,saved,select_q vs adaptive_q,14,184,2,0
+optional,case1354_pegase,saved,select_q vs greedy_sm2,26,166,8,0
+optional,case1354_pegase,saved,select_q vs single_q,26,170,4,0
+optional,case1354_pegase,stress,select_q vs adaptive_q,3,0,0,0
+optional,case1354_pegase,stress,select_q vs greedy_sm2,3,0,0,0
+optional,case1354_pegase,stress,select_q vs single_q,3,0,0,0
+optional,case14,native,select_q vs adaptive_q,0,3,0,0
+optional,case14,native,select_q vs greedy_sm2,3,0,0,0
+optional,case14,native,select_q vs single_q,0,3,0,0
+optional,case14,saved,select_q vs adaptive_q,28,172,0,0
+optional,case14,saved,select_q vs greedy_sm2,60,127,13,0
+optional,case14,saved,select_q vs single_q,39,160,1,0
+optional,case14,stress,select_q vs adaptive_q,0,3,0,0
+optional,case14,stress,select_q vs greedy_sm2,3,0,0,0
+optional,case14,stress,select_q vs single_q,0,3,0,0
+optional,case240,dc,select_q vs adaptive_q,0,3,0,0
+optional,case240,dc,select_q vs greedy_sm2,1,2,0,0
+optional,case240,dc,select_q vs single_q,0,3,0,0
+optional,case240,native,select_q vs adaptive_q,0,0,0,1
+optional,case240,native,select_q vs greedy_sm2,0,0,0,1
+optional,case240,native,select_q vs single_q,0,0,0,1
+optional,case240,witness,select_q vs adaptive_q,1,0,0,0
+optional,case240,witness,select_q vs greedy_sm2,1,0,0,0
+optional,case240,witness,select_q vs single_q,1,0,0,0
+optional,case2869_pegase,dc,select_q vs adaptive_q,2,8,0,0
+optional,case2869_pegase,dc,select_q vs greedy_sm2,2,8,0,0
+optional,case2869_pegase,dc,select_q vs single_q,0,10,0,0
+optional,case2869_pegase,native,select_q vs adaptive_q,1,0,0,0
+optional,case2869_pegase,native,select_q vs greedy_sm2,0,0,1,0
+optional,case2869_pegase,native,select_q vs single_q,1,0,0,0
+optional,case2869_pegase,witness,select_q vs adaptive_q,0,0,1,0
+optional,case2869_pegase,witness,select_q vs greedy_sm2,0,0,1,0
+optional,case2869_pegase,witness,select_q vs single_q,1,0,0,0
+optional,case30,native,select_q vs adaptive_q,0,3,0,0
+optional,case30,native,select_q vs greedy_sm2,0,3,0,0
+optional,case30,native,select_q vs single_q,0,3,0,0
+optional,case30,stress,select_q vs adaptive_q,0,2,0,0
+optional,case30,stress,select_q vs greedy_sm2,2,0,0,0
+optional,case30,stress,select_q vs single_q,0,2,0,0
+optional,case300,native,select_q vs adaptive_q,2,1,0,0
+optional,case300,native,select_q vs greedy_sm2,1,0,2,0
+optional,case300,native,select_q vs single_q,2,1,0,0
+optional,case300,saved,select_q vs adaptive_q,14,80,6,0
+optional,case300,saved,select_q vs greedy_sm2,91,0,9,0
+optional,case300,saved,select_q vs single_q,82,14,4,0
+optional,case300,stress,select_q vs adaptive_q,1,1,1,0
+optional,case300,stress,select_q vs greedy_sm2,2,0,1,0
+optional,case300,stress,select_q vs single_q,2,1,0,0
+optional,case39,native,select_q vs adaptive_q,0,3,0,0
+optional,case39,native,select_q vs greedy_sm2,3,0,0,0
+optional,case39,native,select_q vs single_q,0,3,0,0
+optional,case39,stress,select_q vs adaptive_q,0,3,0,0
+optional,case39,stress,select_q vs greedy_sm2,3,0,0,0
+optional,case39,stress,select_q vs single_q,0,3,0,0
+optional,case57,native,select_q vs adaptive_q,0,3,0,0
+optional,case57,native,select_q vs greedy_sm2,0,3,0,0
+optional,case57,native,select_q vs single_q,2,1,0,0
+optional,case57,saved,select_q vs adaptive_q,50,149,1,0
+optional,case57,saved,select_q vs greedy_sm2,8,192,0,0
+optional,case57,saved,select_q vs single_q,8,186,6,0
+optional,case57,stress,select_q vs adaptive_q,3,0,0,0
+optional,case57,stress,select_q vs greedy_sm2,3,0,0,0
+optional,case57,stress,select_q vs single_q,0,3,0,0
+optional,case7336,dc,select_q vs adaptive_q,3,7,0,0
+optional,case7336,dc,select_q vs greedy_sm2,3,5,2,0
+optional,case7336,dc,select_q vs single_q,5,5,0,0
+optional,case7336,native,select_q vs adaptive_q,1,0,0,0
+optional,case7336,native,select_q vs greedy_sm2,1,0,0,0
+optional,case7336,native,select_q vs single_q,1,0,0,0
+optional,case7336,witness,select_q vs adaptive_q,0,1,0,0
+optional,case7336,witness,select_q vs greedy_sm2,0,0,1,0
+optional,case7336,witness,select_q vs single_q,1,0,0,0
+optional,case9241_pegase,dc,select_q vs adaptive_q,0,3,0,7
+optional,case9241_pegase,dc,select_q vs greedy_sm2,0,3,0,7
+optional,case9241_pegase,dc,select_q vs single_q,0,3,0,7
+optional,case9241_pegase,native,select_q vs adaptive_q,0,1,0,0
+optional,case9241_pegase,native,select_q vs greedy_sm2,0,1,0,0
+optional,case9241_pegase,native,select_q vs single_q,0,1,0,0
+optional,case9241_pegase,witness,select_q vs adaptive_q,0,0,0,1
+optional,case9241_pegase,witness,select_q vs greedy_sm2,0,0,0,1
+optional,case9241_pegase,witness,select_q vs single_q,0,0,0,1
+optional,case_ACTIVSg2000,dc,select_q vs adaptive_q,0,0,0,3
+optional,case_ACTIVSg2000,dc,select_q vs greedy_sm2,0,0,0,3
+optional,case_ACTIVSg2000,dc,select_q vs single_q,0,0,0,3
+optional,case_ACTIVSg2000,native,select_q vs adaptive_q,0,1,0,0
+optional,case_ACTIVSg2000,native,select_q vs greedy_sm2,0,1,0,0
+optional,case_ACTIVSg2000,native,select_q vs single_q,0,1,0,0
+optional,case_ACTIVSg2000,witness,select_q vs adaptive_q,1,0,0,0
+optional,case_ACTIVSg2000,witness,select_q vs greedy_sm2,1,0,0,0
+optional,case_ACTIVSg2000,witness,select_q vs single_q,1,0,0,0
+optional_branch,case240,dc,select_q vs collateral_smw,0,0,0,3
+optional_branch,case240,dc,select_q vs local,0,0,0,3
+optional_branch,case240,native,select_q vs collateral_smw,0,0,0,1
+optional_branch,case240,native,select_q vs local,0,0,0,1
+optional_branch,case2869_pegase,dc,select_q vs alternating_k1,3,0,0,0
+optional_branch,case2869_pegase,dc,select_q vs collateral_smw,10,0,0,0
+optional_branch,case2869_pegase,dc,select_q vs local,3,0,0,0
+optional_branch,case2869_pegase,native,select_q vs alternating_k1,0,0,1,0
+optional_branch,case2869_pegase,native,select_q vs collateral_smw,1,0,0,0
+optional_branch,case2869_pegase,native,select_q vs local,1,0,0,0
+optional_branch,case2869_pegase,witness,select_q vs alternating_k1,0,0,1,0
+optional_branch,case2869_pegase,witness,select_q vs collateral_smw,1,0,0,0
+optional_branch,case7336,dc,select_q vs alternating_k1,2,1,0,0
+optional_branch,case7336,dc,select_q vs collateral_smw,0,0,0,10
+optional_branch,case7336,dc,select_q vs local,0,0,0,3
+optional_branch,case7336,native,select_q vs alternating_k1,1,0,0,0
+optional_branch,case7336,native,select_q vs collateral_smw,0,0,0,1
+optional_branch,case7336,native,select_q vs local,0,0,0,1
+optional_branch,case7336,witness,select_q vs alternating_k1,1,0,0,0
+optional_branch,case7336,witness,select_q vs collateral_smw,0,0,0,1
+optional_branch,case9241_pegase,dc,select_q vs alternating_k1,1,0,0,2
+optional_branch,case9241_pegase,dc,select_q vs collateral_smw,3,0,0,7
+optional_branch,case9241_pegase,dc,select_q vs local,1,0,0,2
+optional_branch,case9241_pegase,native,select_q vs alternating_k1,0,1,0,0
+optional_branch,case9241_pegase,native,select_q vs collateral_smw,0,0,1,0
+optional_branch,case9241_pegase,native,select_q vs local,0,0,1,0
+optional_branch,case9241_pegase,witness,select_q vs alternating_k1,0,0,0,1
+optional_branch,case9241_pegase,witness,select_q vs collateral_smw,0,0,0,1
+optional_branch,case_ACTIVSg2000,dc,select_q vs collateral_smw,0,0,0,3
+optional_branch,case_ACTIVSg2000,dc,select_q vs local,0,0,0,3
+optional_branch,case_ACTIVSg2000,native,select_q vs collateral_smw,1,0,0,0
+optional_branch,case_ACTIVSg2000,native,select_q vs local,1,0,0,0
+optional_grainger_archive,case118,native,grainger_alt1,0,2,0,0
+optional_grainger_archive,case118,native,grainger_collateral_warm,0,2,0,0
+optional_grainger_archive,case118,native,grainger_local,0,2,0,0
+optional_grainger_archive,case118,stress,grainger_alt1,0,0,2,0
+optional_grainger_archive,case118,stress,grainger_collateral_warm,1,0,1,0
+optional_grainger_archive,case118,stress,grainger_local,1,0,1,0
+optional_grainger_archive,case1354_pegase,native,grainger_alt1,0,1,0,0
+optional_grainger_archive,case1354_pegase,native,grainger_collateral_warm,1,0,0,0
+optional_grainger_archive,case1354_pegase,native,grainger_local,1,0,0,0
+optional_grainger_archive,case1354_pegase,stress,grainger_alt1,1,0,0,0
+optional_grainger_archive,case1354_pegase,stress,grainger_collateral_warm,1,0,0,0
+optional_grainger_archive,case1354_pegase,stress,grainger_local,1,0,0,0
+optional_grainger_archive,case14,native,grainger_alt1,2,0,0,0
+optional_grainger_archive,case14,native,grainger_collateral_warm,2,0,0,0
+optional_grainger_archive,case14,native,grainger_local,2,0,0,0
+optional_grainger_archive,case14,stress,grainger_alt1,2,0,0,0
+optional_grainger_archive,case14,stress,grainger_collateral_warm,2,0,0,0
+optional_grainger_archive,case14,stress,grainger_local,2,0,0,0
+optional_grainger_archive,case30,native,grainger_alt1,0,2,0,0
+optional_grainger_archive,case30,native,grainger_collateral_warm,0,2,0,0
+optional_grainger_archive,case30,native,grainger_local,0,2,0,0
+optional_grainger_archive,case30,stress,grainger_alt1,1,0,0,0
+optional_grainger_archive,case30,stress,grainger_collateral_warm,1,0,0,0
+optional_grainger_archive,case30,stress,grainger_local,1,0,0,0
+optional_grainger_archive,case300,native,grainger_alt1,0,0,2,0
+optional_grainger_archive,case300,native,grainger_collateral_warm,1,0,1,0
+optional_grainger_archive,case300,native,grainger_local,1,0,1,0
+optional_grainger_archive,case300,stress,grainger_alt1,2,0,0,0
+optional_grainger_archive,case300,stress,grainger_collateral_warm,2,0,0,0
+optional_grainger_archive,case300,stress,grainger_local,2,0,0,0
+optional_grainger_archive,case39,native,grainger_alt1,1,1,0,0
+optional_grainger_archive,case39,native,grainger_collateral_warm,1,1,0,0
+optional_grainger_archive,case39,native,grainger_local,2,0,0,0
+optional_grainger_archive,case39,stress,grainger_alt1,2,0,0,0
+optional_grainger_archive,case39,stress,grainger_collateral_warm,2,0,0,0
+optional_grainger_archive,case39,stress,grainger_local,2,0,0,0
+optional_grainger_archive,case57,native,grainger_alt1,0,2,0,0
+optional_grainger_archive,case57,native,grainger_collateral_warm,0,2,0,0
+optional_grainger_archive,case57,native,grainger_local,0,2,0,0
+optional_grainger_archive,case57,stress,grainger_alt1,1,1,0,0
+optional_grainger_archive,case57,stress,grainger_collateral_warm,2,0,0,0
+optional_grainger_archive,case57,stress,grainger_local,2,0,0,0
+optional_saved,case1354_pegase,saved,nearest_gen [case1354_pegase_violations],77,123,0,0
+optional_saved,case1354_pegase,saved,sensitivity_collat [case1354_pegase_violations],39,157,4,0
+optional_saved,case14,saved,nearest_gen [case14_violations],92,105,3,0
+optional_saved,case14,saved,sensitivity [case14_violations],92,105,3,0
+optional_saved,case14,saved,sensitivity_collat [case14_violations],81,119,0,0
+optional_saved,case300,saved,nearest_gen [case300_violations],50,0,0,0
+optional_saved,case300,saved,nearest_gen [case300_violations_batched],100,0,0,0
+optional_saved,case300,saved,sensitivity [case300_violations],47,0,3,0
+optional_saved,case300,saved,sensitivity_collat [case300_violations],42,0,8,0
+optional_saved,case300,saved,sensitivity_collat [case300_violations_batched],80,0,20,0
+optional_saved,case57,saved,nearest_gen [case57_violations],10,190,0,0
+optional_saved,case57,saved,sensitivity [case57_violations],9,191,0,0
+optional_saved,case57,saved,sensitivity_collat [case57_violations],9,191,0,0
+saved,case1354_pegase,saved,adaptive_q vs equal_q,30,165,5,0
+saved,case1354_pegase,saved,adaptive_q vs greedy_sm2,26,166,8,0
+saved,case1354_pegase,saved,adaptive_q vs single_q,26,166,8,0
+saved,case1354_pegase,saved,nearest_gen [case1354_pegase_violations],77,123,0,0
+saved,case1354_pegase,saved,sensitivity_collat [case1354_pegase_violations],39,157,4,0
+saved,case14,saved,adaptive_q vs equal_q,54,137,9,0
+saved,case14,saved,adaptive_q vs greedy_sm2,60,127,13,0
+saved,case14,saved,adaptive_q vs single_q,28,143,29,0
+saved,case14,saved,nearest_gen [case14_violations],88,105,7,0
+saved,case14,saved,sensitivity [case14_violations],92,105,3,0
+saved,case14,saved,sensitivity_collat [case14_violations],81,111,8,0
+saved,case300,saved,adaptive_q vs equal_q,85,12,3,0
+saved,case300,saved,adaptive_q vs greedy_sm2,91,0,9,0
+saved,case300,saved,adaptive_q vs single_q,82,12,6,0
+saved,case300,saved,nearest_gen [case300_violations],50,0,0,0
+saved,case300,saved,nearest_gen [case300_violations_batched],100,0,0,0
+saved,case300,saved,sensitivity [case300_violations],47,0,3,0
+saved,case300,saved,sensitivity_collat [case300_violations],42,0,8,0
+saved,case300,saved,sensitivity_collat [case300_violations_batched],80,0,20,0
+saved,case57,saved,adaptive_q vs equal_q,47,147,6,0
+saved,case57,saved,adaptive_q vs greedy_sm2,8,149,43,0
+saved,case57,saved,adaptive_q vs single_q,1,150,49,0
+saved,case57,saved,nearest_gen [case57_violations],10,147,43,0
+saved,case57,saved,sensitivity [case57_violations],9,149,42,0
+saved,case57,saved,sensitivity_collat [case57_violations],9,149,42,0
+saved50,case1354_pegase,saved,nearest_gen [case1354_pegase_violations],77,123,0,0
+saved50,case1354_pegase,saved,sensitivity_collat [case1354_pegase_violations],39,157,4,0
+saved50,case14,saved,nearest_gen [case14_violations],88,105,7,0
+saved50,case14,saved,sensitivity [case14_violations],92,105,3,0
+saved50,case14,saved,sensitivity_collat [case14_violations],81,111,8,0
+saved50,case300,saved,nearest_gen [case300_violations],50,0,0,0
+saved50,case300,saved,nearest_gen [case300_violations_batched],100,0,0,0
+saved50,case300,saved,sensitivity [case300_violations],47,0,3,0
+saved50,case300,saved,sensitivity_collat [case300_violations],42,0,8,0
+saved50,case300,saved,sensitivity_collat [case300_violations_batched],80,0,20,0
+saved50,case57,saved,nearest_gen [case57_violations],10,190,0,0
+saved50,case57,saved,sensitivity [case57_violations],9,191,0,0
+saved50,case57,saved,sensitivity_collat [case57_violations],9,191,0,0
+wide_greedy,case7336,dc,select_q vs greedy_sm72,2,5,3,0
+wide_greedy,case7336,native,select_q vs greedy_sm72,1,0,0,0
+witness,case240,witness,adaptive_q vs equal_q,1,0,0,0
+witness,case240,witness,adaptive_q vs greedy_sm2,1,0,0,0
+witness,case240,witness,adaptive_q vs single_q,1,0,0,0
+witness,case240,witness,adaptive_q_interleaved vs adaptive_q,1,0,0,0
+witness,case240,witness,adaptive_q_interleaved vs equal_q_interleaved,1,0,0,0
+witness,case240,witness,adaptive_q_interleaved vs single_q_interleaved,1,0,0,0
+witness,case2869_pegase,witness,adaptive_q vs equal_q,0,0,1,0
+witness,case2869_pegase,witness,adaptive_q vs greedy_sm2,0,0,1,0
+witness,case2869_pegase,witness,adaptive_q vs single_q,1,0,0,0
+witness,case2869_pegase,witness,adaptive_q_interleaved vs adaptive_q,1,0,0,0
+witness,case2869_pegase,witness,adaptive_q_interleaved vs equal_q_interleaved,0,0,1,0
+witness,case2869_pegase,witness,adaptive_q_interleaved vs single_q_interleaved,1,0,0,0
+witness,case7336,witness,adaptive_q vs equal_q,1,0,0,0
+witness,case7336,witness,adaptive_q vs greedy_sm2,0,0,1,0
+witness,case7336,witness,adaptive_q vs single_q,1,0,0,0
+witness,case7336,witness,adaptive_q_interleaved vs adaptive_q,0,0,1,0
+witness,case7336,witness,adaptive_q_interleaved vs equal_q_interleaved,0,0,1,0
+witness,case7336,witness,adaptive_q_interleaved vs single_q_interleaved,1,0,0,0
+witness,case9241_pegase,witness,adaptive_q vs equal_q,0,0,0,1
+witness,case9241_pegase,witness,adaptive_q vs greedy_sm2,0,0,0,1
+witness,case9241_pegase,witness,adaptive_q vs single_q,0,0,0,1
+witness,case9241_pegase,witness,adaptive_q_interleaved vs adaptive_q,0,0,0,1
+witness,case9241_pegase,witness,adaptive_q_interleaved vs equal_q_interleaved,0,0,0,1
+witness,case9241_pegase,witness,adaptive_q_interleaved vs single_q_interleaved,0,0,0,1
+witness,case_ACTIVSg2000,witness,adaptive_q vs equal_q,1,0,0,0
+witness,case_ACTIVSg2000,witness,adaptive_q vs greedy_sm2,1,0,0,0
+witness,case_ACTIVSg2000,witness,adaptive_q vs single_q,1,0,0,0
+witness,case_ACTIVSg2000,witness,adaptive_q_interleaved vs adaptive_q,1,0,0,0
+witness,case_ACTIVSg2000,witness,adaptive_q_interleaved vs equal_q_interleaved,1,0,0,0
+witness,case_ACTIVSg2000,witness,adaptive_q_interleaved vs single_q_interleaved,1,0,0,0
+witness_branch,case2869_pegase,witness,adaptive_q vs alternating_k1,0,0,1,0
+witness_branch,case2869_pegase,witness,adaptive_q vs collateral_smw,1,0,0,0
+witness_branch,case2869_pegase,witness,adaptive_q_interleaved vs alternating_k1,0,0,1,0
+witness_branch,case2869_pegase,witness,adaptive_q_interleaved vs collateral_smw,1,0,0,0
+witness_branch,case7336,witness,adaptive_q vs alternating_k1,1,0,0,0
+witness_branch,case7336,witness,adaptive_q vs collateral_smw,0,0,0,1
+witness_branch,case7336,witness,adaptive_q_interleaved vs alternating_k1,1,0,0,0
+witness_branch,case7336,witness,adaptive_q_interleaved vs collateral_smw,0,0,0,1
+witness_branch,case9241_pegase,witness,adaptive_q vs alternating_k1,0,0,0,1
+witness_branch,case9241_pegase,witness,adaptive_q vs collateral_smw,0,0,0,1
+witness_branch,case9241_pegase,witness,adaptive_q_interleaved vs alternating_k1,0,0,0,1
+witness_branch,case9241_pegase,witness,adaptive_q_interleaved vs collateral_smw,0,0,0,1
